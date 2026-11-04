@@ -2,7 +2,7 @@
 
 apt-get update
 # MXE dependencies
-apt-get install --no-install-recommends autoconf automake autopoint bash bison bzip2 flex g++ g++-multilib gettext git gperf intltool libc6-dev-i386 libclang-dev libgdk-pixbuf-xlib-2.0-dev libltdl-dev libgl-dev libpcre2-dev libssl-dev libtool-bin libxml-parser-perl lzip make openssl p7zip-full patch perl python3 python3-mako python3-packaging python3-pkg-resources python3-setuptools python-is-python3 ruby sed sqlite3 unzip wget xz-utils
+apt-get install --no-install-recommends autoconf automake autopoint bash bison bzip2 flex g++ g++-multilib gettext git gperf intltool libc6-dev-i386 libclang-dev libgdk-pixbuf-xlib-2.0-dev libltdl-dev libgl-dev libpcre2-dev libssl-dev libtool-bin libxml-parser-perl lzip make openssl p7zip-full patch perl python3 python3-mako python3-packaging python3-pkg-resources python3-setuptools python-is-python3 ruby sed sqlite3 unzip wget xz-utils icu-devtools
 # Apertium et al. dependencies
 apt-get install --no-install-recommends libutfcpp-dev python3-yaml libjson-perl libcarp-always-perl libipc-system-simple-perl rsync ssh zip libxml2-utils xsltproc
 

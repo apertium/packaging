@@ -5,6 +5,7 @@ debian/tmp/usr/bin/apertium-des*
 debian/tmp/usr/bin/apertium-extract-caps
 debian/tmp/usr/bin/apertium-interchunk
 debian/tmp/usr/bin/apertium-multiple-translations
+debian/tmp/usr/bin/apertium-normalize
 debian/tmp/usr/bin/apertium-postchunk
 debian/tmp/usr/bin/apertium-postlatex
 debian/tmp/usr/bin/apertium-postlatex-raw

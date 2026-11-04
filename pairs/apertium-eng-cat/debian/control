@@ -29,16 +29,8 @@ Depends: apertium (>= 3.9.12),
          cg3 (>= 1.5.1),
          ${misc:Depends},
          ${shlibs:Depends}
-Provides: apertium-cat-eng
-Conflicts: apertium-cat-eng
+Provides: apertium-cat-eng, apertium-en-ca, apertium-ca-en
+Conflicts: apertium-cat-eng, apertium-en-ca, apertium-ca-en
 Description: Apertium translation data for the English-Catalan pair
  Data package providing Apertium language resources for translating
  between the English and Catalan languages.
-
-Package: apertium-en-ca
-Architecture: all
-Depends: apertium-eng-cat (= ${binary:Version}), ${misc:Depends}
-Section: oldlibs
-Provides: apertium-ca-en
-Description: Transitional dummy package for apertium-eng-cat
- This is a transitional dummy package. It can safely be removed.

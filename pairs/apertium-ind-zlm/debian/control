@@ -22,15 +22,8 @@ Depends: apertium (>= 3.9.12),
          cg3 (>= 1.5.1),
          ${misc:Depends},
          ${shlibs:Depends}
-Provides: apertium-zlm-ind
+Provides: apertium-zlm-ind, apertium-ms-id, apertium-id-ms
+Conflicts: apertium-zlm-ind, apertium-ms-id, apertium-id-ms
 Description: Apertium translation data for the Indonesian-Malay pair
  Data package providing Apertium language resources for translating
  between the Indonesian and Malay languages.
-
-Package: apertium-id-ms
-Architecture: all
-Depends: apertium-ind-zlm (= ${binary:Version}), ${misc:Depends}
-Provides: apertium-ms-id
-Section: oldlibs
-Description: Transitional dummy package for apertium-ind-zlm
- This is a transitional dummy package. It can safely be removed.

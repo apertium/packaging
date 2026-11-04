@@ -25,7 +25,7 @@ P=`apt-cache policy`
 P="$P "`lsb_release -c`"/dummy"
 P="$P "`grep CODENAME /etc/lsb-release`"/dummy"
 DISTRO="$1"
-for D in sid bookworm trixie forky  jammy noble questing resolute kali-rolling
+for D in sid bookworm trixie forky  jammy noble resolute stonking kali-rolling
 do
 	if [[ $P == *$D/* ]]
 	then

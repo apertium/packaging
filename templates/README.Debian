@@ -1,0 +1,6 @@
+This package is primarily maintained in https://github.com/apertium/packaging
+which is a cross-platform repository that generates this Debian package.
+
+If you are making routine changes to multiple packages in the Apertium ecosystem,
+please raise it with us so we can incorporate such changes across all
+packages simultaneously/automatically.

@@ -54,7 +54,7 @@ my $distros = $targets->{'distros'};
 my $archs = $targets->{'archs'};
 
 my @includes = qw(test/tests\.json test/.*-input\.txt test/.*-expected\.txt test/.*-gold\.txt);
-my @excludes = qw(\.svn.* \.git.* \.circleci.* \.travis.* \.clang.* \.editorconfig \.readthedocs.* autogen\.sh cmake\.sh CONTRIBUTING.* INSTALL Jenkinsfile \.build-config\.yml \.taskcluster\.yml);
+my @excludes = qw(\.svn.* \.git.* \.circleci.* \.travis.* \.clang.* \.editorconfig \.readthedocs.* autogen\.sh cmake\.sh CONTRIBUTING.* INSTALL Jenkinsfile \.build-config\.yml \.taskcluster\.yml uv\.lock);
 if (-s $opts{p}.'/exclude.txt') {
    open FILE, $opts{p}.'/exclude.txt';
    while (<FILE>) {
@@ -313,6 +313,7 @@ if ($rv ne $opts{v}) {
 print `tar --no-acls --no-xattrs '--mtime=$opts{d}' -cf '${pkname}_$opts{v}.orig.tar' -T orig.lst`;
 `pbzip2 -9c '${pkname}_$opts{v}.orig.tar' > '${pkname}_$opts{v}.orig.tar.bz2'`;
 print `cp -av --reflink=auto '$ENV{AUTOPKG_PKPATH}/debian' '$pkname-$opts{v}/'`;
+print `cp -av --reflink=auto '$ENV{AUTOPKG_HOME}/templates/README.Debian' '$pkname-$opts{v}/debian/'`;
 
 while (my ($k,$v) = each(%cnfs)) {
    if ($v) {

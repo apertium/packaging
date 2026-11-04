@@ -24,15 +24,8 @@ Depends: apertium (>= 3.9.12),
          cg3 (>= 1.5.1),
          ${misc:Depends},
          ${shlibs:Depends}
-Provides: apertium-it-es, apertium-ita-spa
-Conflicts: apertium-it-es, apertium-ita-spa
+Provides: apertium-it-es, apertium-ita-spa, apertium-es-it
+Conflicts: apertium-it-es, apertium-ita-spa, apertium-es-it
 Description: Apertium translation data for the Spanish-Italian pair
  Data package providing Apertium language resources for translating
  between the Spanish and Italian languages.
-
-Package: apertium-es-it
-Architecture: all
-Depends: apertium-spa-ita (= ${binary:Version}), ${misc:Depends}
-Section: oldlibs
-Description: Transitional dummy package for apertium-spa-ita
- This is a transitional dummy package. It can safely be removed.

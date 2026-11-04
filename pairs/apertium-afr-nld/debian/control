@@ -25,15 +25,8 @@ Depends: apertium (>= 3.9.12),
          cg3 (>= 1.5.1),
          ${misc:Depends},
          ${shlibs:Depends}
-Provides: apertium-nld-afr
+Provides: apertium-nld-afr, apertium-nl-af, apertium-af-nl
+Conflicts: apertium-nld-afr, apertium-nl-af, apertium-af-nl
 Description: Apertium translation data for the Afrikaans-Dutch pair
  Data package providing Apertium language resources for translating
  between the Afrikaans and Dutch languages.
-
-Package: apertium-af-nl
-Architecture: all
-Depends: apertium-afr-nld (= ${binary:Version}), ${misc:Depends}
-Provides: apertium-nl-af
-Section: oldlibs
-Description: Transitional dummy package for apertium-afr-nld
- This is a transitional dummy package. It can safely be removed.

@@ -125,6 +125,7 @@ rm -f %{buildroot}/%{_datadir}/man/man1/*lextor*
 %{_bindir}/apertium-extract-caps
 %{_bindir}/apertium-interchunk
 %{_bindir}/apertium-multiple-translations
+%{_bindir}/apertium-normalize
 %{_bindir}/apertium-postchunk
 %{_bindir}/apertium-postlatex
 %{_bindir}/apertium-postlatex-raw

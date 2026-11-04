@@ -25,16 +25,8 @@ Depends: apertium (>= 3.9.12),
          cg3 (>= 1.5.1),
          ${misc:Depends},
          ${shlibs:Depends}
-Provides: apertium-cat-por
-Conflicts: apertium-cat-por
+Provides: apertium-cat-por, apertium-ca-pt, apertium-pt-ca
+Conflicts: apertium-cat-por, apertium-ca-pt, apertium-pt-ca
 Description: Apertium translation data for the Portuguese-Catalan pair
  Data package providing Apertium language resources for translating
  between the Portuguese and Catalan languages.
-
-Package: apertium-pt-ca
-Architecture: all
-Depends: apertium-por-cat (= ${binary:Version}), ${misc:Depends}
-Provides: apertium-ca-pt
-Section: oldlibs
-Description: Transitional dummy package for apertium-por-cat
- This is a transitional dummy package. It can safely be removed.

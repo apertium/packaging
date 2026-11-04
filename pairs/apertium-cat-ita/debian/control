@@ -21,15 +21,8 @@ Vcs-Browser: https://salsa.debian.org/science-team/apertium-cat-ita
 Package: apertium-cat-ita
 Architecture: all
 Depends: apertium (>= 3.9.12), ${misc:Depends}, ${shlibs:Depends}
-Provides: apertium-ita-cat
+Provides: apertium-ita-cat, apertium-it-ca, apertium-ca-it
+Conflicts: apertium-ita-cat, apertium-it-ca, apertium-ca-it
 Description: Apertium translation data for the Catalan-Italian pair
  Data package providing Apertium language resources for translating
  between the Catalan and Italian languages.
-
-Package: apertium-ca-it
-Architecture: all
-Depends: apertium-cat-ita (= ${binary:Version}), ${misc:Depends}
-Provides: apertium-it-ca
-Section: oldlibs
-Description: Transitional dummy package for apertium-cat-ita
- This is a transitional dummy package. It can safely be removed.

@@ -27,18 +27,10 @@ Depends: apertium (>= 3.9.12),
          cg3 (>= 1.5.1),
          ${misc:Depends},
          ${shlibs:Depends}
-Provides: apertium-cat-spa
-Conflicts: apertium-cat-spa
+Provides: apertium-cat-spa, apertium-ca-es, apertium-es-ca
+Conflicts: apertium-cat-spa, apertium-ca-es, apertium-es-ca
 Replaces: apertium-es-ca (<< 2.0.0~)
 Breaks: apertium-es-ca (<< 2.0.0~)
 Description: Apertium translation data for the Spanish-Catalan pair
  Data package providing Apertium language resources for translating
  between the Spanish and Catalan languages.
-
-Package: apertium-es-ca
-Architecture: all
-Depends: apertium-spa-cat (= ${binary:Version}), ${misc:Depends}
-Section: oldlibs
-Provides: apertium-ca-es
-Description: Transitional dummy package for apertium-spa-cat
- This is a transitional dummy package. It can safely be removed.
